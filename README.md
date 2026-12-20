@@ -3,6 +3,8 @@
 **Free Mac app: copy photos, videos, voice recordings and files from your Android phone to your Mac.**
 Over Wi‑Fi or a USB cable. No cloud upload, no app on the phone.
 
+![Phonelet Drop on a Mac showing an Android phone's photo albums](screenshot.jpg)
+
 **Download:** [Phonelet Drop 0.1.0 (notarized DMG, 10 MB)](https://github.com/modorapps/phonelet-drop/releases/latest) · or https://phonelet.app/drop
 
 ```
