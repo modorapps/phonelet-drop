@@ -26,6 +26,8 @@ Open Drop and it looks for your phone by itself. The first time it shows a QR co
 **Settings ▸ Developer options ▸ Wireless debugging ▸ Pair device with QR code** and scan it.
 
 ## Want the whole phone on your Mac?
+
+[![Phonelet on a Mac showing an Android phone](phonelet.jpg)](https://phonelet.app/?utm_source=github&utm_medium=drop)
 [Phonelet](https://phonelet.app/?utm_source=github&utm_medium=drop) shows and controls your whole Android phone in a Mac window.
 
 ---
